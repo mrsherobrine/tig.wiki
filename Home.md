@@ -1,7 +1,9 @@
 VIG
 
 Very Incremental Game or
+
 Variably Interesting Gloves or
+
 Vigilante In Grape or...
 
 
