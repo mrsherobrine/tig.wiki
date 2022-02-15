@@ -1,6 +1,4 @@
-# vigsave format
-
-this page shows you how the `.vigsave` file format works
+this page docuemnts the `.vigsave` file format that is used to store your saves
 
 ## general
 
