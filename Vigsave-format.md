@@ -10,7 +10,7 @@ this page docuemnts the `.vigsave` file format that is used to store your saves
 
 `:` is used as a separator between data
 
-all values are LITTLE ENDIAN (least significant bytes last)
+all values are BIG ENDIAN (least significant bytes last)
 
 a byte is an 8-bit unsigned integer
 
