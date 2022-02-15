@@ -36,4 +36,4 @@ example: `:(0x00,0x00,0x00,0x05)` gives u32(5)
 
 ## implementations
 
-check the vigsave folder in the main repo
+check the util/vigsave folder in the main repo
