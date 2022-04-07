@@ -1,5 +1,3 @@
-# commands
-
 this is a list of all commands in tig, and how they work.
 
 ## `clear`
