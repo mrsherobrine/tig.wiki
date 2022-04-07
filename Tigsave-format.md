@@ -1,4 +1,4 @@
-this page docuemnts the `.vigsave` file format that is used to store your saves
+this page docuemnts the `.tigsave` file format that is used to store your saves
 
 ## format
 
