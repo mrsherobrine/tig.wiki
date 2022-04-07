@@ -1,5 +1,9 @@
 this page docuemnts the `.tigsave` file format that is used to store your saves
 
+## disclaimer 
+> just because you know how the save format works, does not mean you can just go and edit it.
+> bad things can happen and i am not responsible for you losing your save, 'kay?
+
 ## format
 
 
