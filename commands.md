@@ -1,5 +1,10 @@
 this is a list of all commands in tig, and how they work.
 
+## `balance`
+> shorthands: `bal`, `b`
+
+shows your credits balance
+
 ## `clear`
 > alias: `cls`
 clears the screen.
@@ -24,6 +29,14 @@ accepts an argument. to get a list of acceptable arguments, run the command.
 > shorthand: `m`
 
 used for showing info about or buying machines.
+
 buying: `m(achine) [machine] [amount]`
 
 info: `m(achine) [machine]`
+
+## `upgrade`
+> shorthand: `u`
+
+use this to upgrade machines. each upgrade increases the income multiplier by 1.
+
+buying: `u(pgrade) [machine] [amount]
