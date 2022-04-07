@@ -13,7 +13,7 @@ some text'll pop up.
 cool. now you can buy your first machine!
 
 ### type `list machine` into the terminal.
-> shorthand: `ls m`
+> shorthand: `l m`
 
 try buying one of them lightswitches. they give you credits because of their satisfying click that your keyboard can't ever make.
 
