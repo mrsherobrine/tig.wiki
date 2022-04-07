@@ -44,4 +44,4 @@ example: `:(0x00, 0x00, 0x00, 0x001)(0x00, 0x00, 0x00, 0x001)` gives int[1] with
 
 ## implementations
 
-check the util/vigsave folder in the main repo
+check the util/tigsave folder in the main repo
