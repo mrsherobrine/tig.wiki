@@ -2,6 +2,8 @@ hey there!
 
 it seems you're new to tig, eh? no worries, i gotchu.
 
+first thing to know: tig runs on a tick loop of 2 ticks per second.
+
 # tig 101
 
 ### type `balance` into the terminal.
