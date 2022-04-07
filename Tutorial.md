@@ -20,7 +20,7 @@ try buying one of them lightswitches. they give you credits because of their sat
 
 you've paid, and your income has increased! good job you, very proud.
 
-if you run ´balance´ again, that info should correspond!
+if you run `balance` again, that info should correspond!
 
 you're done now, so much work!
 
