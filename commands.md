@@ -34,9 +34,12 @@ buying: `m(achine) [machine] [amount]`
 
 info: `m(achine) [machine]`
 
+## `nuuuuuuuuuke`
+nukes your saves. *irreversible*. requires a special passphrase found in the source code. mostly used for development
+
 ## `upgrade`
 > shorthand: `u`
 
 use this to upgrade machines. each upgrade increases the income multiplier by 1.
 
-buying: `u(pgrade) [machine] [amount]
+buying: `u(pgrade) [machine] [amount]`
