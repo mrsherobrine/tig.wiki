@@ -13,8 +13,10 @@ increments your credits by one. like cookie clicker, but without the cookies.
 exits the game. DOES NOT SAVE BEFOREHAND!
 
 ## `list`
-> shorthand: `ls`
-Usage: `list|ls [arg]`
+> shorthand: `l`
+Usage: `list|l [arg]`
+
+used for getting lists of things.
 
 accepts an argument. to get a list of acceptable arguments, run the command.
 
